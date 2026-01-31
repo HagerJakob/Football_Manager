@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚽ Football Manager</h1>
+            <div class="season-info">
+                <span id="season-year">Saison: 2026</span>
+                <span id="matchday-info">Spieltag: 0/34</span>
+                <span id="budget-info">Budget: €0M</span>
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="table">📊 Tabelle</button>
+            <button class="tab-btn" data-tab="schedule">📅 Spielplan</button>
+            <button class="tab-btn" data-tab="squad">👥 Kader</button>
+            <button class="tab-btn" data-tab="transfers">💰 Transfers</button>
+            <button class="tab-btn" data-tab="simulate">▶️ Saison</button>
+        </nav>
+
+        <main>
+            <!-- Tabelle Tab -->
+            <div id="table-tab" class="tab-content active">
+                <h2>Liga-Tabelle</h2>
+                <div class="table-container">
+                    <table class="league-table">
+                        <thead>
+                            <tr>
+                                <th>Pos</th>
+                                <th>Verein</th>
+                                <th>Sp</th>
+                                <th>S</th>
+                                <th>U</th>
+                                <th>N</th>
+                                <th>Tore</th>
+                                <th>Diff</th>
+                                <th>Pkt</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <tr>
+                                <td colspan="9" class="loading">Lade Tabelle...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Spielplan Tab -->
+            <div id="schedule-tab" class="tab-content">
+                <h2>Spielplan</h2>
+                <div class="matchday-selector">
+                    <button id="prev-matchday">← Vorheriger</button>
+                    <span id="current-matchday">1. Spieltag</span>
+                    <button id="next-matchday">Nächster →</button>
+                </div>
+                <div class="matches-container" id="matches-list">
+                    <p class="loading">Lade Spielplan...</p>
+                </div>
+            </div>
+
+            <!-- Kader Tab -->
+            <div id="squad-tab" class="tab-content">
+                <h2>Mein Kader</h2>
+                <div class="team-selector">
+                    <label>Verein:</label>
+                    <select id="team-selector">
+                        <option value="">Wähle einen Verein...</option>
+                    </select>
+                </div>
+                <div class="squad-controls">
+                    <label>Formation:</label>
+                    <select id="formation-selector">
+                        <option value="4-4-2">4-4-2</option>
+                        <option value="4-3-3">4-3-3</option>
+                        <option value="4-2-3-1">4-2-3-1</option>
+                        <option value="3-5-2">3-5-2</option>
+                        <option value="5-3-2">5-3-2</option>
+                    </select>
+                </div>
+                <div class="squad-sections">
+                    <div class="starting-eleven">
+                        <h3>Startelf</h3>
+                        <div id="starting-eleven-list" class="player-list">
+                            <p class="loading">Wähle einen Verein aus...</p>
+                        </div>
+                    </div>
+                    <div class="bench">
+                        <h3>Bank & Reserven</h3>
+                        <div id="bench-list" class="player-list">
+                            <p class="loading">Wähle einen Verein aus...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transfers Tab -->
+            <div id="transfers-tab" class="tab-content">
+                <h2>Transfermarkt</h2>
+                <div class="transfer-info">
+                    <p>💰 Verfügbares Budget: <span id="transfer-budget">€0M</span></p>
+                </div>
+                <div class="transfer-search">
+                    <input type="text" id="player-search" placeholder="Spieler suchen...">
+                    <select id="position-filter">
+                        <option value="">Alle Positionen</option>
+                        <option value="TW">Torhüter</option>
+                        <option value="IV">Innenverteidiger</option>
+                        <option value="LV">Linksverteidiger</option>
+                        <option value="RV">Rechtsverteidiger</option>
+                        <option value="ZM">Mittelfeld</option>
+                        <option value="ST">Stürmer</option>
+                    </select>
+                </div>
+                <div id="transfer-list" class="player-list">
+                    <p class="loading">Lade verfügbare Spieler...</p>
+                </div>
+            </div>
+
+            <!-- Saison Simulieren Tab -->
+            <div id="simulate-tab" class="tab-content">
+                <h2>Saison-Steuerung</h2>
+                <div class="simulation-controls">
+                    <div class="control-group">
+                        <h3>📅 Aktueller Status</h3>
+                        <p>Saison: <strong id="sim-season">2026</strong></p>
+                        <p>Spieltag: <strong id="sim-matchday">0/34</strong></p>
+                        <p>Liga: <strong id="sim-league">Bundesliga</strong></p>
+                    </div>
+
+                    <div class="control-group">
+                        <h3>⚙️ Simulation</h3>
+                        <button id="sim-next-matchday" class="btn-primary">
+                            Nächsten Spieltag simulieren
+                        </button>
+                        <button id="sim-rest-season" class="btn-secondary">
+                            Rest der Saison simulieren
+                        </button>
+                        <button id="advance-season" class="btn-secondary" disabled>
+                            Zur nächsten Saison
+                        </button>
+                    </div>
+
+                    <div class="control-group">
+                        <h3>🎮 Spiel starten</h3>
+                        <button id="new-game" class="btn-primary">
+                            Neue Karriere starten
+                        </button>
+                        <div class="game-setup" id="game-setup" style="display: none;">
+                            <label>Anzahl Teams:</label>
+                            <select id="num-teams">
+                                <option value="18">18 Teams</option>
+                                <option value="20">20 Teams</option>
+                                <option value="16">16 Teams</option>
+                            </select>
+                            <button id="start-game" class="btn-primary">Spiel starten</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="simulation-log">
+                    <h3>📰 Aktuelle Events</h3>
+                    <div id="event-log" class="event-log">
+                        <p class="info-message">Starte eine neue Karriere oder simuliere einen Spieltag.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Football Manager © 2026 | Alle Namen und Vereine sind fiktiv</p>
+        </footer>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+{
+  "name": "Beispiel-Liga",
+  "seasonYear": 2026,
+  "teams": [
+    {
+      "name": "FC Nordheim",
+      "country": "Deutschland",
+      "budget": 80000000,
+      "tactic": "4-3-3",
+      "players": [
+        {
+          "name": "Thomas Fischer",
+          "age": 28,
+          "position": "TW",
+          "overall": 82,
+          "potential": 85,
+          "form": 88,
+          "morale": 90,
+          "stamina": 100
+        },
+        {
+          "name": "Leon Weber",
+          "age": 24,
+          "position": "IV",
+          "overall": 78,
+          "potential": 85,
+          "form": 85,
+          "morale": 88,
+          "stamina": 95
+        },
+        {
+          "name": "Max Schneider",
+          "age": 26,
+          "position": "IV",
+          "overall": 80,
+          "potential": 83,
+          "form": 87,
+          "morale": 85,
+          "stamina": 92
+        },
+        {
+          "name": "Erik Müller",
+          "age": 22,
+          "position": "LV",
+          "overall": 75,
+          "potential": 83,
+          "form": 82,
+          "morale": 88,
+          "stamina": 98
+        },
+        {
+          "name": "Jonas Schmidt",
+          "age": 25,
+          "position": "RV",
+          "overall": 77,
+          "potential": 81,
+          "form": 84,
+          "morale": 86,
+          "stamina": 96
+        },
+        {
+          "name": "Paul Wagner",
+          "age": 27,
+          "position": "ZM",
+          "overall": 81,
+          "potential": 82,
+          "form": 86,
+          "morale": 89,
+          "stamina": 94
+        },
+        {
+          "name": "Felix Becker",
+          "age": 23,
+          "position": "ZM",
+          "overall": 76,
+          "potential": 84,
+          "form": 83,
+          "morale": 87,
+          "stamina": 97
+        },
+        {
+          "name": "Tim Hoffmann",
+          "age": 25,
+          "position": "RM",
+          "overall": 79,
+          "potential": 83,
+          "form": 85,
+          "morale": 88,
+          "stamina": 95
+        },
+        {
+          "name": "Marco Klein",
+          "age": 29,
+          "position": "ST",
+          "overall": 83,
+          "potential": 83,
+          "form": 89,
+          "morale": 91,
+          "stamina": 93
+        },
+        {
+          "name": "Daniel Wolf",
+          "age": 26,
+          "position": "ST",
+          "overall": 80,
+          "potential": 85,
+          "form": 86,
+          "morale": 89,
+          "stamina": 95
+        },
+        {
+          "name": "Jan Richter",
+          "age": 21,
+          "position": "LM",
+          "overall": 72,
+          "potential": 85,
+          "form": 80,
+          "morale": 85,
+          "stamina": 98
+        }
+      ]
+    },
+    {
+      "name": "SV Bergheim",
+      "country": "Deutschland",
+      "budget": 60000000,
+      "tactic": "4-4-2",
+      "players": [
+        {
+          "name": "Michael Neumann",
+          "age": 30,
+          "position": "TW",
+          "overall": 80,
+          "potential": 80,
+          "form": 85,
+          "morale": 87,
+          "stamina": 100
+        },
+        {
+          "name": "Stefan Meyer",
+          "age": 27,
+          "position": "IV",
+          "overall": 76,
+          "potential": 79,
+          "form": 83,
+          "morale": 85,
+          "stamina": 93
+        },
+        {
+          "name": "Andreas Koch",
+          "age": 25,
+          "position": "IV",
+          "overall": 75,
+          "potential": 81,
+          "form": 82,
+          "morale": 84,
+          "stamina": 95
+        },
+        {
+          "name": "Christian Bauer",
+          "age": 28,
+          "position": "LV",
+          "overall": 77,
+          "potential": 78,
+          "form": 84,
+          "morale": 86,
+          "stamina": 92
+        },
+        {
+          "name": "Martin Schäfer",
+          "age": 26,
+          "position": "RV",
+          "overall": 76,
+          "potential": 80,
+          "form": 83,
+          "morale": 85,
+          "stamina": 94
+        },
+        {
+          "name": "Robert Schulz",
+          "age": 29,
+          "position": "ZM",
+          "overall": 78,
+          "potential": 78,
+          "form": 85,
+          "morale": 88,
+          "stamina": 91
+        },
+        {
+          "name": "Peter Lang",
+          "age": 24,
+          "position": "ZM",
+          "overall": 74,
+          "potential": 82,
+          "form": 81,
+          "morale": 83,
+          "stamina": 96
+        },
+        {
+          "name": "Oliver Kraus",
+          "age": 27,
+          "position": "LM",
+          "overall": 77,
+          "potential": 79,
+          "form": 84,
+          "morale": 86,
+          "stamina": 94
+        },
+        {
+          "name": "Simon Berg",
+          "age": 26,
+          "position": "RM",
+          "overall": 76,
+          "potential": 81,
+          "form": 83,
+          "morale": 85,
+          "stamina": 95
+        },
+        {
+          "name": "Alexander Frank",
+          "age": 28,
+          "position": "ST",
+          "overall": 79,
+          "potential": 80,
+          "form": 86,
+          "morale": 88,
+          "stamina": 92
+        },
+        {
+          "name": "Kevin Braun",
+          "age": 23,
+          "position": "ST",
+          "overall": 73,
+          "potential": 83,
+          "form": 80,
+          "morale": 82,
+          "stamina": 97
+        }
+      ]
+    }
+  ]
+}
